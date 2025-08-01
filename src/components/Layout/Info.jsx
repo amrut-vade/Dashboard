@@ -47,7 +47,7 @@ const contacts = [
 export const Info = () => {
     
   return (
-    <aside className="w-72 h-screen bg-white shadow-md p-4 overflow-y-auto">
+    <aside className="w-72 h-screen bg-white shadow-md p-4  hidden lg:block overflow-y-auto">
       <div className="text-md text-gray-600 font-semibold mb-3">Notifications</div>
       <ul className="space-y-4 mb-6">
         {notifications.map((item, index) => (
